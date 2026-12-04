@@ -5,8 +5,8 @@ Usage statistics of [Logan Search](https://logan-search.org), updated once a day
 ## Yesterday
 
 <!-- daily-queries:start -->
-**Queries on 2026-12-02 (UTC): 83** on the backend (BRC Analytics history).
-The logan-search.org counter increased by 80 between 2026-12-02 06:00 and 2026-12-03 06:00 UTC.
+**Queries on 2026-12-03 (UTC): 53** on the backend (BRC Analytics history).
+The logan-search.org counter increased by 69 between 2026-12-03 06:00 and 2026-12-04 06:00 UTC.
 <!-- daily-queries:end -->
 
 ## Queries made on logan-search.org
