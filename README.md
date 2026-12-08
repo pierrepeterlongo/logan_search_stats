@@ -1,39 +1,50 @@
 # Logan Search usage statistics
 
-Usage statistics of [Logan Search](https://logan-search.org), updated once a day.
+Usage statistics of [Logan Search](https://logan-search.org) and
+[https://brc-analytics.org/logan-search](https://brc-analytics.org/logan-search), updated once a day.
+
+## Queries made on the backend
+
+The figure shows the logan-search.org counter up to 2026-10-30 (11,573 queries), then adds the backend queries
+submitted after that date, with one point per day. Since the two sources do not count the same queries, the second
+part is not a strict continuation of the first.
+
+![Backend queue statistics](brc_queue_plot.png)
+
+## Length of the queried sequences
+
+The top panel shows the cumulative length of the queried sequences, from zero at day 1: the first query whose length
+is known, as this information is only available since December 2026. The bottom panel shows the distribution of the
+lengths of all these queries.
+
+![Query length statistics](brc_query_bases_plot.png)
 
 ## Yesterday
 
 <!-- daily-queries:start -->
 **Queries on 2026-12-07 (UTC): 53** on the backend (BRC Analytics history).
-The logan-search.org counter increased by 196 between 2026-12-07 06:00 and 2026-12-08 06:00 UTC.
+
+**Cumulative length of the sequences queried that day: 41.4 kb** (41,439 bases); 173 kb (172,950 bases) in total since day 1 (2026-12-05 14:36 UTC).
 <!-- daily-queries:end -->
 
-## Queries made on logan-search.org
+## Queue wait over the last 3 days
 
-Total queries, backend errors and rejected queue over time.
+Wait before a query starts, per UTC day. Queries answered from Galaxy's job cache are excluded, as they never queue.
 
-![logan-search.org statistics](logan_stats_plot.png)
-
-## Queries made on the backend
-
-The top panel shows the logan-search.org counter up to 2026-10-30 (11,573 queries), then adds the backend queries
-submitted after that date, with one point per day. Since the two sources do not count the same queries, the second
-part is not a strict continuation of the first.
-
-The bottom panel shows the daily median and 90th percentile of the wait before a query starts. Queries answered from
-Galaxy's job cache are excluded, as they never queue.
-
-![Backend queue statistics](brc_queue_plot.png)
+<!-- queue-wait:start -->
+| Day (UTC) | Queries | Errors | Cache hits | Median wait | 90th percentile wait | Max wait |
+|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-05 | 161 | 0 | 20 | 12 s | 12 s | 36 s |
+| 2026-12-06 | 305 | 0 | 10 | 12 s | 12 s | 12 s |
+| 2026-12-07 | 53 | 0 | 3 | 12 s | 12 s | 18 s |
+<!-- queue-wait:end -->
 
 ## Data origin
 
-The figures come from two services, which do not count the same queries:
+The figures come from https://dev.brc-analytics.org/api/v1/galaxy/kmindex/queue/history (BRC Analytics, from Galaxy),
+which lists the queries made on the backend, including queries made by other means, notably through
+https://logan.dev.brc-analytics.org/.
 
-| Source | What it counts | Provided by |
-|---|---|---|
-| https://logan-search.org/api/admin/stats | Queries made on logan-search.org, including failed queries and queries answered from the local cache | logan-search.org |
-| https://dev.brc-analytics.org/api/v1/galaxy/kmindex/queue/history | Queries made on the backend, including queries made by other means, notably through https://logan.dev.brc-analytics.org/ | BRC Analytics, from Galaxy |
-
-The first source can therefore count more queries than the second, because of failed and locally cached queries. The
-second one also includes queries that were not made on logan-search.org.
+Until 2026-10-30, the cumulative count comes from the logan-search.org counter
+(https://logan-search.org/api/admin/stats), which is no longer used. That counter also included failed queries and
+queries answered from the local cache, so it counts more queries than the backend history.
