@@ -22,9 +22,7 @@ lengths of all these queries.
 ## Yesterday
 
 <!-- daily-queries:start -->
-**Queries on 2026-12-13 (UTC): 0** on the backend (BRC Analytics history).
-
-**Cumulative length of the sequences queried that day: 0 b** (0 bases); 414 kb (413,626 bases) in total since day 1 (2026-12-05 14:36 UTC).
+**Queries on 2026-12-13 (UTC): 1,300** on the backend (BRC Analytics history).
 <!-- daily-queries:end -->
 
 ## Queue wait over the last 3 days
@@ -34,14 +32,14 @@ Wait before a query starts, per UTC day. Queries answered from Galaxy's job cach
 <!-- queue-wait:start -->
 | Day (UTC) | Queries | Errors | Cache hits | Median wait | 90th percentile wait | Max wait |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12-11 | 1 | 0 | 0 | 12 s | 12 s | 12 s |
-| 2026-12-12 | 0 | 0 | 0 | – | – | – |
-| 2026-12-13 | 0 | 0 | 0 | – | – | – |
+| 2026-12-11 | 615 | 0 | 5 | 12 s | 12 s | 3.6 min |
+| 2026-12-12 | 918 | 0 | 0 | 12 s | 12 s | 18 s |
+| 2026-12-13 | 1,300 | 0 | 43 | 12 s | 12 s | 2.5 min |
 <!-- queue-wait:end -->
 
 ## Data origin
 
-The figures come from https://dev.brc-analytics.org/api/v1/galaxy/kmindex/queue/history (BRC Analytics, from Galaxy),
+The figures come from https://brc-analytics.org/api/v1/galaxy/kmindex/queue/history (BRC Analytics, from Galaxy),
 which lists the queries made on the backend, including queries made by other means, notably through
 https://logan.dev.brc-analytics.org/.
 
