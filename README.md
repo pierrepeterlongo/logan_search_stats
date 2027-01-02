@@ -22,9 +22,9 @@ lengths of all these queries.
 ## Yesterday
 
 <!-- daily-queries:start -->
-**Queries on 2026-12-31 (UTC): 0** on the backend (BRC Analytics history).
+**Queries on 2027-01-01 (UTC): 26** on the backend (BRC Analytics history).
 
-**Cumulative length of the sequences queried that day: 0 b** (0 bases); 2.59 Mb (2,592,241 bases) in total since day 1 (2026-12-05 14:36 UTC).
+**Cumulative length of the sequences queried that day: 27.6 kb** (27,552 bases); 2.62 Mb (2,619,793 bases) in total since day 1 (2026-12-05 14:36 UTC).
 <!-- daily-queries:end -->
 
 ## Queue wait over the last 3 days
@@ -34,9 +34,9 @@ Wait before a query starts, per UTC day. Queries answered from Galaxy's job cach
 <!-- queue-wait:start -->
 | Day (UTC) | Queries | Errors | Cache hits | Median wait | 90th percentile wait | Max wait |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12-29 | 149 | 0 | 1 | 12 s | 29 s | 1.9 min |
 | 2026-12-30 | 33 | 0 | 0 | 12 s | 3.4 min | 6.3 min |
 | 2026-12-31 | 0 | 0 | 0 | – | – | – |
+| 2027-01-01 | 26 | 0 | 0 | 12 s | 39 s | 48 s |
 <!-- queue-wait:end -->
 
 ## Data origin
